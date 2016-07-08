@@ -15,7 +15,7 @@ Sidebar.html is designed to be as lightweight as possible. This means using only
 
 **Spinner.html**
 
-This file creates the spinner displayed while data is being compiled. The script is licensed under the MIT Licence from [Felix Gnass](http://spin.js.org/).
+This file creates the spinner displayed while data is being compiled. The script is licensed under the MIT License from [Felix Gnass](http://spin.js.org/).
 
 Code Structure
 --------------
