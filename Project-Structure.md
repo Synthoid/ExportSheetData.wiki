@@ -32,9 +32,9 @@ Broad stroke formatting rules:
 
 Broad stroke formatting rules:
 * New line div tags (unless used for empty padding)
+* camelCase id and class naming
 * CSS is declared at the top of the file in the `<style>` tag
 * JavaScript should be loaded at the bottom of the page
 * JavaScript should follow the same rules set out for ExportSheetData.gs
-* camelCase id and class naming
 
 
