@@ -32,7 +32,7 @@ Broad stroke formatting rules:
 
 Broad stroke formatting rules:
 * New line div tags (unless used for empty padding)
-* CSS is declared in the header of the file in the <style> tag
+* CSS is declared in the header of the file in the `<style>` tag
 * JavaScript should be loaded at the bottom of the page
 * camelCase id and class naming
 
