@@ -16,3 +16,24 @@ Sidebar.html is designed to be as lightweight as possible. This means using only
 **Spinner.html**
 
 This file creates the spinner displayed while data is being compiled. The script is licensed under the MIT Licence from [Felix Gnass](http://spin.js.org/).
+
+Code Structure
+--------------
+
+**ExportSheetData.gs** is written in *JavaScript*.
+
+Broad stroke formatting rules:
+* New line braces
+* camelCase variable and function names
+* Two empty lines between functions
+* If-else statements should be on their own lines
+
+**Sidebar.html** is written in a traditional *HTML5/CSS/JavaScript* web page blend.
+
+Broad stroke formatting rules:
+* New line div tags (unless used for empty padding)
+* CSS is declared in the header of the file in the <style> tag
+* JavaScript should be loaded at the bottom of the page
+* camelCase id and class naming
+
+
