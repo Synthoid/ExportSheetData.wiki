@@ -28,7 +28,7 @@ Broad stroke formatting rules:
 * Two empty lines between functions
 * If-else statements should be on their own lines
 
-**Sidebar.html** is written in a traditional *HTML5/CSS/JavaScript* web page blend.
+**Sidebar.html** is written in a traditional *HTML5 / CSS / JavaScript* web page blend.
 
 Broad stroke formatting rules:
 * New line div tags (unless used for empty padding)
