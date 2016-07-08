@@ -1,3 +1,4 @@
-Table of Contents
-1. Contributing
-2. Project structure
+Table of Contents:
+
+[1 Contributing](https://github.com/Synthoid/ExportSheetData/wiki/Contributing)
+[2 Project structure]()
