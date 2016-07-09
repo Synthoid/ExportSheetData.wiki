@@ -8,6 +8,8 @@ Before writing your own code, be sure to examine the [Project Sctructure](https:
 
 If you think of a feature that is not currently supported, or if you encounter a bug, feel free to add an issue to the [issues page](https://github.com/Synthoid/ExportSheetData/issues).
 
+When adding an issue for formatting, please note which export format is affected by placing either (JSON) or (XML) at the start of the issue title.
+
 **Fixing Bugs**
 
 Bugs flagged on the issues page will usually be given priority. However, if you find and fix a bug yourself, you can send in a pull request to get your changes merged in.
