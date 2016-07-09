@@ -1,7 +1,7 @@
 File Structure
 --------------
 
-Export Sheet Data's code is located in the src folder and split into three files:
+Export Sheet Data's code is located in the `src` folder and split into three files:
 
 **ExportSheetData.gs**
 
