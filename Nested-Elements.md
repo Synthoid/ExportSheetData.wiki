@@ -55,17 +55,47 @@ With the basics of key formatting covered, let's examine some more advanced form
 
 You can manually specify an element in an array to target when nesting elements in an array. This is done by adding a number preceded by the hash symbol (`#`) and wrapped in braces. For example: `{#1}` will target the first element in an array while `{#3}` will target the third element. If there are not enough elements in the targeted array, new empty object elements will be created until the specified index is reached.
 
+Example:
+
+`[planets]{#1}`, `[planets]{#2}`... `[planets]{#8}`<br>
+`Mercury`, `Venus`... `Neptune`
+
+Would create the array:
+
+`"planets" : [
+"Mercury",
+"Venus",
+...,
+"Neptune"
+]` 
+
 **Array Index Search**
 
 `[ArrayId]{#Number}FieldId`
 
-This is similar to the array index formatting, except the targeted element will have a field called "FieldId" added to it instead of just setting value for the element at the given index.
+This is similar to the array index formatting, except the targeted element will be an object with a field called "FieldId"  instead of the array element at the given index.
+
+Example:
+
+`[planets]{#1}Name`, `[planets]{#2}Name`... `[planets]{#8}Name`<br>
+`Mercury`, `Venus`... `Neptune`
+
+Would create the array:
+
+`"planets" : [
+{ "Name" : "Mercury" },
+{ "Name" : "Venus" },
+...,
+{ "Name" : "Neptune" }
+]` 
 
 **Array Content Searches**
 
 `[ArrayId]{#SearchFieldId}FieldId`
 
-It's possible to target an array element that contains a specific field with a specific value. To do this, add a field ID preceded by the hash symbol. The SearchFieldId should be a key that you have already used in this particular sheet. The value that will be matched is the value of that field in this particular row. **NOTE: Any field searched for this way should have had its value set in one of the cells to the left of this particular field and its nesting must match this key's, or unexpected formatting may occur!**
+It's possible to target an array element that contains a specific field with a specific value. To do this, add a field ID preceded by the hash symbol. The SearchFieldId should be a key that you have already used in this particular sheet. The value that will be matched is the value of that field in this particular row.
+
+**NOTE: Any field searched for this way should have had its value set in one of the cells to the left of this particular field and its nesting must match this key's, or unexpected formatting may occur!**
 
 Advanced Key Formatting
 ------------
@@ -74,7 +104,11 @@ Advanced Key Formatting
 
 `{#ROW}`
 
-The ROW key tells ESD to target an array index specific to the current row. Use this when you want to export nested data with row specific associations. This is also used after the SHEET key to indicate a sheet array when exporting both sheet arrays and nested elements.
+The ROW key tells ESD to target an array index specific to the current row. Use this when you want to export nested data with row specific associations, often within array elements. For example, the following would allow you to have row specific data contained in object elements below an array called 'ships':
+
+`[ships]{#ROW}Name`, `[ships]{#ROW}MaidenVoyageDate`, `[ships]{#ROW}Captain`
+
+This is also used after the SHEET key to indicate a sheet array when exporting both sheet arrays and nested elements.
 
 **SHEET**
 
