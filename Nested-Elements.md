@@ -2,6 +2,11 @@ Nested elements are a powerful feature of Export Sheet Data. They allow you to e
 
 **Only JSON supports nested elements currently, but XML support is being worked on!**
 
+[1. Using Nested Elements](#using-nested-elements)<br>
+[2. Key Formatting](#key-formatting)<br>
+[3. Advanced Key Formatting](#advanced-key-formatting)<br>
+[4. Limitations](#limitations)
+
 Using Nested Elements
 ------------
 To use nested elements, simply check the "Nested Elements" checkbox under "General Options".
@@ -39,7 +44,7 @@ All nested element keys follow the basic structure of `subpath1/subpath2/.../sub
 `{#SHEET}{#ROW}[Spells]{#Fireball}Damage`<br>
 `[Countries]{#Country}[Regions]{#Region}Town`
 
-In-depth Key Formatting
+Key Formatting
 ------------
 
 With the basics of key formatting covered, let's examine some more advanced formatting.
@@ -102,3 +107,14 @@ It is not always necessary to indicate the full path to a nested field. If a pre
 All three of these fields will target the same nested element. (An object with a field 'ColorName' with value matching this row's 'ColorName' field that is an element of an array called 'Colors') The cached values will be kept until another key changes them. This can be used to cut down on redundant key formatting. For example:
 
 `[Colors]{#ColorName}R`, `[Colors]G`, `[Colors]B`, `[Colors]{#InvertColorName}R`, `[Colors]G`, `[Colors]B`
+
+Limitations
+------------
+
+The following are the current limitations for nested elements in ESD:
+
+* XML nesting not supported (being worked on)
+* Cannot have fields with the same ending key name (ie cannot have `[fields]{#ID}` and `[fields]{#ID}[subfields]{#ID}` currently
+* Cannot create empty arrays or empty objects
+
+These issues are not permanent will eventually be fixed.
