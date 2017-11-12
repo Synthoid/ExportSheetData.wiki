@@ -106,7 +106,11 @@ It is not always necessary to indicate the full path to a nested field. If a pre
 
 All three of these fields will target the same nested element. (An object with a field 'ColorName' with value matching this row's 'ColorName' field that is an element of an array called 'Colors') The cached values will be kept until another key changes them. This can be used to cut down on redundant key formatting. For example:
 
-`[Colors]{#ColorName}R`, `[Colors]G`, `[Colors]B`, `[Colors]{#InvertColorName}R`, `[Colors]G`, `[Colors]B`
+`[Colors]{#ColorName}R`, `[Colors]{#ColorName}G`, `[Colors]{#ColorName}B`
+
+Can be shortened to:
+
+`[Colors]{#ColorName}R`, `[Colors]G`, `[Colors]B`
 
 Limitations
 ------------
