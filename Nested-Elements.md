@@ -5,7 +5,8 @@ Nested elements are a powerful feature of Export Sheet Data. They allow you to e
 [1. Using Nested Elements](#using-nested-elements)<br>
 [2. Key Formatting](#key-formatting)<br>
 [3. Advanced Key Formatting](#advanced-key-formatting)<br>
-[4. Limitations](#limitations)
+[4. Limitations](#limitations)<br>
+[5. Examples](#examples)
 
 Using Nested Elements
 ------------
@@ -156,3 +157,8 @@ The following are the current limitations for nested elements in ESD:
 * Cannot create empty arrays or empty objects
 
 These issues are not permanent will eventually be fixed.
+
+Examples
+------------
+
+An example sheet showing a variety of nested element formatting can be viewed [here](https://docs.google.com/spreadsheets/d/1DjXA7ue_fnqe6gYGwl2TJenzOek7Y-9h_Rplx9aGdHU/edit?usp=sharing).
