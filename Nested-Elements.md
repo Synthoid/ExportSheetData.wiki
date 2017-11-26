@@ -154,6 +154,7 @@ The following are the current limitations for nested elements in ESD:
 
 * XML nesting not supported (being worked on)
 * Cannot have fields with the same ending key name (ie cannot have `[fields]{#ID}` and `[fields]{#ID}[subfields]{#ID}` currently
+* Array index caching will break if an object field is used (ie `[array]{objectId}` will throw an error, but `[array]{#searchId}{objectId}` will work as expected)
 * Cannot create empty arrays or empty objects
 
 These issues are not permanent will eventually be fixed.
