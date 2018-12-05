@@ -62,13 +62,14 @@ Example:
 `Mercury`, `Venus`... `Neptune`
 
 Would create the array:
-
-`"planets" : [
-"Mercury",
-"Venus",
-...,
-"Neptune"
-]` 
+```
+"planets" : [
+  "Mercury",
+  "Venus",
+  ...,
+  "Neptune"
+]
+```
 
 **Array Index Search**
 
@@ -83,12 +84,14 @@ Example:
 
 Would create the array:
 
-`"planets" : [
-{ "Name" : "Mercury" },
-{ "Name" : "Venus" },
-...,
-{ "Name" : "Neptune" }
-]` 
+```
+"planets" : [
+  { "Name" : "Mercury" },
+  { "Name" : "Venus" },
+  ...,
+  { "Name" : "Neptune" }
+]
+```
 
 **Array Content Searches**
 
