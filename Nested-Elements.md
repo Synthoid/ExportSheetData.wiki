@@ -64,7 +64,7 @@ Sheet name: `Planets`
 -- | -- | -- | -- | -- | -- | -- | --
 Mercury | Venus | Earth | Mars | Jupiter | Saturn | Uranus | Neptune
 
-Would create the JSON:
+*JSON:*
 ```json
 {
   "planets": [
@@ -94,8 +94,8 @@ Sheet name: `Planets`
 -- | -- | -- | -- | -- | -- | -- | --
 Mercury | Venus | Earth | Mars | Jupiter | Saturn | Uranus | Neptune
 
-Would create the JSON:
 
+*JSON:*
 ```json
 {
   "planets": [
@@ -142,9 +142,38 @@ Advanced Key Formatting
 
 `{#ROW}`
 
-The ROW key tells ESD to target an array index specific to the current row. Use this when you want to export nested data with row specific associations, often within array elements. For example, the following would allow you to have row specific data contained in object elements below an array called 'ships':
+The ROW key tells ESD to target an array index specific to the current row. Use this when you want to export nested data with row specific associations, often within array elements. The following would allow you to have row specific data contained in object elements below an array:
 
-`[ships]{#ROW}Name`, `[ships]{#ROW}MaidenVoyageDate`, `[ships]{#ROW}Captain`
+Sheet name: `Ships`
+
+[ships]{#ROW}Name | [ships]{#ROW}MaidenVoyageDate | [ships]{#ROW}Captain
+-- | -- | --
+Enterprise (NX-01) | 2153 | Archer
+Enterprise (NCC-1701) | 2245 | Kirk
+Enterprise (NCC-1701-D) | 2363 | Picard
+
+*JSON:*
+```json
+{
+  "ships": [
+    {
+      "Name": "Enterprise (NX-01)",
+      "MaidenVoyageDate": 2153,
+      "Captain": "Archer"
+    },
+    {
+      "Name": "Enterprise (NCC-1701)",
+      "MaidenVoyageDate": 2245,
+      "Captain": "Kirk"
+    },
+    {
+      "Name": "Enterprise (NCC-1701-D)",
+      "MaidenVoyageDate": 2363,
+      "Captain": "Picard"
+    }
+  ]
+}
+```
 
 This is also used after the SHEET key to indicate a sheet array when exporting both sheet arrays and nested elements.
 
