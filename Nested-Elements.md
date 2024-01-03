@@ -58,17 +58,26 @@ You can manually specify an element in an array to target when nesting elements 
 
 Example:
 
-`[planets]{#1}`, `[planets]{#2}`... `[planets]{#8}`<br>
-`Mercury`, `Venus`... `Neptune`
+Sheet name: `Planets`
 
-Would create the array:
-```
-"planets" : [
-  "Mercury",
-  "Venus",
-  ...,
-  "Neptune"
-]
+[planets]{#1} | [planets]{#2} | [planets]{#3} | [planets]{#4} | [planets]{#5} | [planets]{#6} | [planets]{#7} | [planets]{#8}
+-- | -- | -- | -- | -- | -- | -- | --
+Mercury | Venus | Earth | Mars | Jupiter | Saturn | Uranus | Neptune
+
+Would create the JSON:
+```json
+{
+  "planets": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars",
+    "Jupiter",
+    "Saturn",
+    "Uranus",
+    "Neptune"
+  ]
+}
 ```
 
 **Array Index Search**
@@ -79,25 +88,50 @@ This is similar to the array index formatting, except the targeted element will 
 
 Example:
 
-`[planets]{#1}Name`, `[planets]{#2}Name`... `[planets]{#8}Name`<br>
-`Mercury`, `Venus`... `Neptune`
+Sheet name: `Planets`
 
-Would create the array:
+[planets]{#1}Name | [planets]{#2}Name | [planets]{#3}Name | [planets]{#4}Name | [planets]{#5}Name | [planets]{#6}Name | [planets]{#7}Name | [planets]{#8}Name
+-- | -- | -- | -- | -- | -- | -- | --
+Mercury | Venus | Earth | Mars | Jupiter | Saturn | Uranus | Neptune
 
-```
-"planets" : [
-  { "Name" : "Mercury" },
-  { "Name" : "Venus" },
-  ...,
-  { "Name" : "Neptune" }
-]
+Would create the JSON:
+
+```json
+{
+  "planets": [
+    {
+      "Name": "Mercury"
+    },
+    {
+      "Name": "Venus"
+    },
+    {
+      "Name": "Earth"
+    },
+    {
+      "Name": "Mars"
+    },
+    {
+      "Name": "Jupiter"
+    },
+    {
+      "Name": "Saturn"
+    },
+    {
+      "Name": "Uranus"
+    },
+    {
+      "Name": "Neptune"
+    }
+  ]
+}
 ```
 
 **Array Content Searches**
 
 `[ArrayId]{#SearchFieldId}FieldId`
 
-It's possible to target an array element that contains a specific field with a specific value. To do this, add a field ID preceded by the hash symbol. The SearchFieldId should be a key that you have already used in this particular sheet. The value that will be matched is the value of that field in this particular row.
+It's possible to target an array element that contains a specific field with a specific value. To do this, add a field ID preceded by the hash symbol (`#`). The `SearchFieldId` should be a key that you have already used in this particular sheet. The value that will be matched is the value of that field in this particular row.
 
 **NOTE: Any field searched for this way should have had its value set in one of the cells to the left of this particular field and its nesting must match this key's, or unexpected formatting may occur!**
 
